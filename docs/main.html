@@ -7,10 +7,33 @@
     <title>My test page</title>
     <link rel="manifest" href="manifest.json" />
     <link href="styles/style.css" rel="stylesheet" />
-    <script async src="scripts/main.js"></script>
+    <script src="pdfjs/pdf.mjs" type="module"></script>
+    <script src="pdfjs/pdf_viewer.mjs" type="module"></script>
   </head>
   <body>
-    <p>This is my page</p>
-    <input type="file">
+    <header>
+      <h1 id="title"></h1>
+    </header>
+
+    <div id="viewerContainer">
+      <div id="viewer" class="pdfViewer"></div>
+    </div>
+
+    <div id="loadingBar">
+      <div class="progress"></div>
+      <div class="glimmer"></div>
+    </div>
+
+    <footer>
+      <button class="toolbarButton pageUp" title="Previous Page" id="previous" type="button"></button>
+      <button class="toolbarButton pageDown" title="Next Page" id="next" type="button"></button>
+
+      <input type="number" id="pageNumber" class="toolbarField pageNumber" value="1" size="4" min="1" />
+
+      <button class="toolbarButton zoomOut" title="Zoom Out" id="zoomOut" type="button"></button>
+      <button class="toolbarButton zoomIn" title="Zoom In" id="zoomIn" type="button"></button>
+    </footer>
+
+    <script src="viewer.mjs" type="module"></script>
   </body>
 </html>

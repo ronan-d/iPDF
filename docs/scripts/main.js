@@ -1,7 +1,7 @@
-const input_element = document.querySelector("input");
+const foo = document.querySelector("#foo");
 
-function onFileSelected(event) {
-  
+function onClick(e) {
+  navigation.navigate("./foo");
 }
 
-input_element.onchange = onFileSelected;
+foo.addEventListener("click", onClick);

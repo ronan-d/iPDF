@@ -1,3 +1,16 @@
+The entry point is a menu where the user can select amonst these options:
+
+- A "recently viewed" document. These are in a list.
+- Loading a new document with an `<input>` element of type `file`.
+
+Once a document is on display because the user clicked it, how can the
+user come back to the main menu?
+
+An interesting answer: by using the "previous page" command of their
+web browser. On iPhone this is "swipe right from left edge".
+
+----
+
 ```bash
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
